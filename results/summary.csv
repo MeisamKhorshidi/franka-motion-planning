@@ -1,0 +1,7 @@
+angle_deg,planner,trials,validated,median_collision_queries,median_planning_time_ms,median_joint_length_rad
+20,RRT,20,20,400.0,12.7231,1.8042
+20,RRT-Connect,20,20,534.5,14.348,1.9769
+30,RRT,20,20,405.0,13.0366,1.6039
+30,RRT-Connect,20,20,597.0,17.3822,1.9696
+40,RRT,20,20,611.0,17.9697,1.7851
+40,RRT-Connect,20,20,597.5,17.8843,1.9763
